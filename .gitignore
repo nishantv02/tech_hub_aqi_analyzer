@@ -1,0 +1,19 @@
+# Python environments
+.venv/
+env/
+venv/
+__pycache__/
+*.pyc
+
+# Distribution and builds
+dist/
+build/
+*.spec
+
+# Assignment prompt
+AI_Data_Engineer_Candidate_Assignment.docx
+*.docx
+
+# Streamlit/OS
+.streamlit/
+.DS_Store
