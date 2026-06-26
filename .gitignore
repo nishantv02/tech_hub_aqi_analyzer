@@ -6,7 +6,6 @@ __pycache__/
 *.pyc
 
 # Distribution and builds
-dist/
 build/
 *.spec
 
